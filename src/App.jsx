@@ -27,7 +27,7 @@ function App() {
   return (
     <div className="wadah">
       <header className="header-app">
-        <h1>Inventaris Perlengkapan Event</h1>
+        <h1>Stok Perlengkapan Acara</h1>
         <p>Pantau stok, peminjaman, dan kondisi alat acara</p>
       </header>
       <section className="kartu">
