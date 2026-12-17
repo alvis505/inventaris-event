@@ -3,6 +3,7 @@ import { useState, useEffect } from 'react';
 import './App.css';
 import ItemForm from './components/ItemForm';
 import ItemList from './components/ItemList';
+import Summary from './components/Summary';
 
 const KEY = 'inventaris-event-items';
 
@@ -19,14 +20,20 @@ function App() {
   }, [items]);
 
   const handleAddItem = (newItem) => setItems([...items, newItem]);
+  const handleChangeStatus = (id, status) =>
+    setItems(items.map((i) => (i.id === id ? { ...i, status } : i)));
   const handleDeleteItem = (id) => setItems(items.filter((i) => i.id !== id));
 
   return (
     <div className="wadah">
       <header className="header-app">
-        <h1>Inventaris Panitia Event</h1>
+        <h1>Stok Perlengkapan Acara</h1>
         <p>Pantau stok, peminjaman, dan kondisi alat acara</p>
       </header>
+      <section className="kartu">
+        <h2>Ringkasan</h2>
+        <Summary items={items} />
+      </section>
       <section className="kartu">
         <h2>Tambah Barang</h2>
         <ItemForm onAddItem={handleAddItem} />
@@ -35,6 +42,7 @@ function App() {
         <h2>Daftar Barang</h2>
         <ItemList
           items={items}
+          onChangeStatus={handleChangeStatus}
           onDeleteItem={handleDeleteItem}
         />
       </section>
