@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #F5F3EF; font-family: system-ui, Arial, sans-serif; color: #1f2937; }
+.wadah { max-width: 820px; margin: 0 auto; padding: 24px 16px 48px; }
+.header-app { background: #7C2D12; color: #fff; padding: 20px 24px; border-radius: 12px; margin-bottom: 20px; }
+.header-app h1 { margin: 0 0 4px; font-size: 1.6rem; }
+.header-app p { margin: 0; opacity: .85; font-size: .9rem; }
+.kartu { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+.kartu h2 { margin: 0 0 14px; font-size: 1.1rem; color: #7C2D12; }
+.baris { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+.input, .select { padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: .95rem; }
+.input { flex: 1; min-width: 160px; }
+.input-angka { width: 90px; flex: none; min-width: 0; }
+.tombol { padding: 10px 16px; border: none; border-radius: 8px; background: #7C2D12; color: #fff; cursor: pointer; font-size: .9rem; }
+.tombol:disabled { background: #9ca3af; cursor: not-allowed; }
+.tombol-filter { background: #e7e5e4; color: #1f2937; }
+.tombol-filter.aktif { background: #7C2D12; color: #fff; }
+.tombol-hapus { background: #dc2626; padding: 6px 12px; }
+.ringkasan { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.statistik { background: #FFF7ED; border-radius: 10px; padding: 14px; text-align: center; }
+.statistik strong { display: block; font-size: 1.6rem; color: #7C2D12; }
+.statistik span { font-size: .8rem; color: #6b7280; }
+.daftar-barang { list-style: none; margin: 0; padding: 0; }
+.item-barang { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid #e5e7eb; flex-wrap: wrap; }
+.nama-barang { flex: 1; min-width: 140px; }
+.kategori { font-size: .8rem; color: #6b7280; }
+.jumlah { font-weight: 600; width: 70px; }
+.badge { padding: 2px 10px; border-radius: 999px; font-size: .75rem; font-weight: 600; }
+.badge-Tersedia { background: #dcfce7; color: #15803d; }
+.badge-Dipinjam { background: #fef3c7; color: #b45309; }
+.badge-Rusak { background: #fee2e2; color: #b91c1c; }
+.galat { color: #dc2626; font-size: .85rem; margin: 4px 0 0; }
+.kosong { color: #6b7280; text-align: center; padding: 16px 0; }
